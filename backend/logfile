@@ -1,0 +1,38 @@
+2026-01-30 21:02:38.268 -03 [14912] LOG:  iniciando PostgreSQL 18.1 on x86_64-windows, compiled by msvc-19.44.35221, 64-bit
+2026-01-30 21:02:38.273 -03 [14912] LOG:  escutando no endereço IPv6 "::1", porta 5432
+2026-01-30 21:02:38.273 -03 [14912] LOG:  escutando no endereço IPv4 "127.0.0.1", porta 5432
+2026-01-30 21:02:38.387 -03 [27304] LOG:  sistema de banco de dados foi interrompido; última execução em 2026-01-30 20:52:59 -03
+2026-01-30 21:02:39.600 -03 [27304] LOG:  sistema de banco de dados não foi desligado corretamente; recuperação automática está em andamento
+2026-01-30 21:02:39.610 -03 [27304] LOG:  redo inicia em 0/1CF03B8
+2026-01-30 21:02:39.610 -03 [27304] LOG:  comprimento de registro inválido em 0/1CF0488: esperado pelo menos 24, obtido 0
+2026-01-30 21:02:39.610 -03 [27304] LOG:  refazer feito em 0/1CF0410 uso do sistema: CPU: usuário: 0.00 s, sistema: 0.00 s, decorrido: 0.00 s
+2026-01-30 21:02:39.622 -03 [33204] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-01-30 21:02:39.643 -03 [33204] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.004 s, total=0.030 s; sync files=2, longest=0.003 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/1CF0488, redo lsn=0/1CF0488
+2026-01-30 21:02:39.657 -03 [14912] LOG:  sistema de banco de dados está pronto para aceitar conexões
+2026-01-30 21:07:39.655 -03 [33204] LOG:  checkpoint starting: time
+2026-01-30 21:07:40.142 -03 [33204] LOG:  checkpoint complete: wrote 4 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.440 s, sync=0.019 s, total=0.488 s; sync files=5, longest=0.007 s, average=0.004 s; distance=16 kB, estimate=16 kB; lsn=0/1CF4810, redo lsn=0/1CF47B8
+2026-01-30 21:22:39.174 -03 [33204] LOG:  checkpoint starting: time
+2026-01-30 21:22:39.431 -03 [33204] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.220 s, sync=0.010 s, total=0.266 s; sync files=3, longest=0.005 s, average=0.004 s; distance=0 kB, estimate=15 kB; lsn=0/1CF4BA8, redo lsn=0/1CF4B50
+2026-01-30 21:24:05.155 -03 [32540] ERRO:  erro de sintaxe em ou prÃ³ximo a "SELECT" no caractere 25
+2026-01-30 21:24:05.155 -03 [32540] COMANDO:  SELECT * FROM ouvidoria
+	SELECT * FROM register;
+2026-01-30 21:24:29.269 -03 [32540] ERRO:  erro de sintaxe em ou prÃ³ximo a "SELECT" no caractere 24
+2026-01-30 21:24:29.269 -03 [32540] COMANDO:  SELECT * FROM register
+	SELECT * FROM register;
+2026-01-30 21:27:39.301 -03 [32540] ERRO:  erro de sintaxe em ou prÃ³ximo a "SELECT" no caractere 24
+2026-01-30 21:27:39.301 -03 [32540] COMANDO:  SELECT * FROM register
+	SELECT * FROM register;
+2026-01-30 21:27:39.443 -03 [33204] LOG:  checkpoint starting: time
+2026-01-30 21:27:39.688 -03 [33204] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.217 s, sync=0.013 s, total=0.245 s; sync files=3, longest=0.006 s, average=0.005 s; distance=1 kB, estimate=13 kB; lsn=0/1CF5098, redo lsn=0/1CF5040
+2026-01-30 21:32:39.699 -03 [33204] LOG:  checkpoint starting: time
+2026-01-30 21:32:39.978 -03 [33204] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.227 s, sync=0.028 s, total=0.280 s; sync files=3, longest=0.020 s, average=0.010 s; distance=1 kB, estimate=12 kB; lsn=0/1CF56B8, redo lsn=0/1CF5660
+2026-01-30 21:37:39.979 -03 [33204] LOG:  checkpoint starting: time
+2026-01-30 21:37:40.112 -03 [33204] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.104 s, sync=0.004 s, total=0.133 s; sync files=1, longest=0.003 s, average=0.003 s; distance=1 kB, estimate=11 kB; lsn=0/1CF5AC0, redo lsn=0/1CF5A68
+2026-01-30 21:42:39.124 -03 [33204] LOG:  checkpoint starting: time
+2026-01-30 21:42:39.380 -03 [33204] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.223 s, sync=0.014 s, total=0.257 s; sync files=3, longest=0.009 s, average=0.005 s; distance=1 kB, estimate=10 kB; lsn=0/1CF6230, redo lsn=0/1CF61D8
+2026-01-30 21:47:39.397 -03 [33204] LOG:  checkpoint starting: time
+2026-01-30 21:47:39.679 -03 [33204] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.233 s, sync=0.020 s, total=0.285 s; sync files=3, longest=0.007 s, average=0.007 s; distance=2 kB, estimate=9 kB; lsn=0/1CF6B80, redo lsn=0/1CF6B28
+2026-01-30 21:48:48.730 -03 [14912] LOG:  client backend (PID 32540) foi terminado pela exceção 0xC000013A
+2026-01-30 21:48:48.730 -03 [14912] DETALHE:  Processo que falhou estava executando: SELECT * FROM register;
+2026-01-30 21:48:48.730 -03 [14912] DICA:  Veja o arquivo de cabeçalho C "ntstatus.h" para obter uma descrição do valor hexadecimal.
+2026-01-30 21:48:48.733 -03 [14912] LOG:  terminando quaisquer outros processos servidor ativos
